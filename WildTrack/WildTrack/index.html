@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Internship Application Portal</h1>
+    <p>Apply for your dream internship!</p>
+
+    <form action="submit.php" method="POST" id="appForm">
+
+        <label>Full Name</label>
+        <input type="text" name="name" id="name"
+        placeholder="Enter full name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+        placeholder="Enter email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone"
+        pattern="[0-9]{10}" placeholder="10 digit number" required>
+
+        <label>College Name</label>
+        <input type="text" name="college"
+        placeholder="Enter college name" required>
+
+        <label>Qualification</label>
+        <select name="qualification" required>
+            <option value="">Select Qualification</option>
+            <option>B.E / B.Tech</option>
+            <option>BCA</option>
+            <option>B.Sc</option>
+            <option>MCA</option>
+            <option>Other</option>
+        </select>
+
+        <label>Internship Domain</label>
+        <select name="domain" required>
+            <option value="">Select Domain</option>
+            <option>Web Development</option>
+            <option>Python Development</option>
+            <option>Java Development</option>
+            <option>Data Science</option>
+            <option>Artificial Intelligence</option>
+            <option>Cloud Computing</option>
+        </select>
+
+        <label>Internship Duration</label>
+        <select name="duration" required>
+            <option value="">Select Duration</option>
+            <option>1 Month</option>
+            <option>3 Months</option>
+            <option>6 Months</option>
+        </select>
+
+        <label>Skills</label>
+        <textarea name="skills"
+        placeholder="Enter your skills" required></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
